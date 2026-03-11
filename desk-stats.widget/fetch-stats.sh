@@ -70,7 +70,7 @@ request = urllib.request.Request(
     },
 )
 
-  try:
+try:
     with urllib.request.urlopen(request, timeout=15) as response:
         data = json.loads(response.read().decode("utf-8"))
 except Exception as exc:
