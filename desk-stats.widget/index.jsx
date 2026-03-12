@@ -4,7 +4,7 @@ export const command = "bash ./desk-stats.widget/fetch-stats.sh";
 
 export const className = `
   top: 48px;
-  right: 36px;
+  right: 36px
   width: 320px;
   color: #f4efe6;
   font-family: "SF Pro Display", "PingFang SC", sans-serif;
